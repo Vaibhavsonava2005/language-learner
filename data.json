@@ -1,0 +1,57 @@
+{
+    "Italian": {
+        "Hello": "Ciao",
+        "How are you?": "Come stai?",
+        "Thank you": "Grazie",
+        "I am hungry": "Ho fame",
+        "I am tired": "Sono stanco",
+        "Good morning": "Buongiorno",
+        "Good night": "Buonanotte",
+        "Goodbye": "Arrivederci",
+        "Excuse me": "Scusi"
+    },
+    "Spanish": {
+        "Hello": "Hola",
+        "How are you?": "¿Cómo estás?",
+        "Thank you": "Gracias",
+        "I am hungry": "Tengo hambre",
+        "I am tired": "Estoy cansado",
+        "Good morning": "Buenos días",
+        "Good night": "Buenas noches",
+        "Goodbye": "Adiós",
+        "Excuse me": "Perdón"
+    },
+    "French": {
+        "Hello": "Bonjour",
+        "How are you?": "Comment ça va ?",
+        "Thank you": "Merci",
+        "I am hungry": "J'ai faim",
+        "I am tired": "Je suis fatigué",
+        "Good morning": "Bonjour",
+        "Good night": "Bonne nuit",
+        "Goodbye": "Au revoir",
+        "Excuse me": "Excusez-moi"
+    },
+    "German": {
+        "Hello": "Hallo",
+        "How are you?": "Wie geht's?",
+        "Thank you": "Danke",
+        "I am hungry": "Ich habe Hunger",
+        "I am tired": "Ich bin müde",
+        "Good morning": "Guten Morgen",
+        "Good night": "Gute Nacht",
+        "Goodbye": "Tschüss",
+        "Excuse me": "Entschuldigung"
+    },
+    "Japanese": {
+        "Hello": "Konnichiwa",
+        "How are you?": "Genki desu ka?",
+        "Thank you": "Arigato",
+        "I am hungry": "Onaka ga suita",
+        "I am tired": "Tsukareta",
+        "Good morning": "Ohayo gozaimasu",
+        "Good night": "Oyasuminasai",
+        "Goodbye": "Sayonara",
+        "Excuse me": "Sumimasen"
+    }
+}
